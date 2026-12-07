@@ -11,17 +11,16 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sunilkumar62001197@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sunil-kumar-sky123/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sunil-portfolio-2026.vercel.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1902_Max-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Qt2HsgLHgH/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1977_Max-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Qt2HsgLHgH/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Pupil_1222-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/sunilemail10)
 
 </div>
 
 ##  About
 
--  Pre-final-year B.Tech CSE @ Galgotias University
+-  Pre-final-year B.Tech CSE 
 -  Building full-stack apps (MERN) and AI tools (Python)
 -  AWS ImpactX Finalist, IIT Bombay Techfest 2025
--  Open to internships, collabs & hackathons
 
 ```js
 const sunil = {
@@ -61,7 +60,7 @@ Semantic matching with a downloadable **PDF report**.
 
 ##  Tech Stack
 
-<img src="https://skillicons.dev/icons?i=cpp,java,js,py,react,nodejs,express,mongodb,mysql,git,docker&perline=11" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=cpp,js,mysql,git,docker&perline=11" alt="Tech stack" />
 
 ##  Live Stats
 
