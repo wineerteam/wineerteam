@@ -76,19 +76,3 @@ Semantic matching with a downloadable **PDF report**.
 
 </div>
 
-## 🌐 3D Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/wineerteam/wineerteam/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
-
-</div>
-
-
-</details>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,100:00D4FF&height=90&section=footer" width="100%"/>
-
-</div>
